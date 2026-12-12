@@ -1,0 +1,796 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Usman Public School | English World</title>
+
+<style>
+:root {
+  --navy: #101a35;
+  --blue: #4169e1;
+  --purple: #7955d9;
+  --ink: #17213b;
+  --muted: #66718a;
+  --paper: #f5f7fc;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* HEADER */
+
+header {
+  position: sticky;
+  top: 0;
+  background: var(--navy);
+  color: white;
+  z-index: 10;
+}
+
+.nav {
+  max-width: 1160px;
+  margin: auto;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 900;
+  font-size: 19px;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  border: 2px solid #aebfff;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.navlinks {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.navlinks a {
+  color: white;
+  text-decoration: none;
+}
+
+.navlinks a:hover { color: #9bb4ff; }
+
+/* HERO */
+
+.hero {
+  background:
+    radial-gradient(circle at 80% 20%, #7955d955, transparent 28%),
+    linear-gradient(120deg, #101a35, #263d78, #493a8c);
+  color: white;
+  padding: 75px 22px;
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 1160px;
+  margin: auto;
+}
+
+.school-name {
+  font-size: 20px;
+  letter-spacing: 4px;
+  color: #c8d4ff;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 68px;
+  line-height: 1.1;
+  margin: 10px 0;
+}
+
+.hero h1 span { color: #aebfff; }
+
+.hero p {
+  color: #e0e6ff;
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 650px;
+  margin: 20px auto;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 12px;
+  background: #8ea8ff;
+  color: #101a35;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* MAIN */
+
+main {
+  max-width: 1160px;
+  margin: auto;
+  padding: 45px 22px;
+}
+
+.section-head h2 { font-size: 32px; }
+
+.section-head p { color: var(--muted); }
+
+/* DESIGNER INFORMATION */
+
+.details-panel {
+  background: white;
+  border: 1px solid #e6eaf3;
+  border-radius: 18px;
+  padding: 25px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 25px #1b2b5010;
+}
+
+.details-panel h2 {
+  margin-top: 0;
+  color: #344fbb;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.detail {
+  background: #f5f7fc;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.detail strong {
+  display: block;
+  color: #52618a;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.detail span {
+  font-weight: bold;
+  color: #17213b;
+}
+
+/* CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  border: 1px solid #e6eaf3;
+  box-shadow: 0 8px 25px #1b2b5010;
+}
+
+.card .icon { font-size: 38px; }
+
+.card h3 { margin: 15px 0 10px; }
+
+.card p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.card a {
+  color: #365bd0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* GRAMMAR */
+
+.panel {
+  background: white;
+  border: 1px solid #e6eaf3;
+  border-radius: 20px;
+  padding: 25px;
+  margin-top: 25px;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.tab {
+  border: 1px solid #e6eaf3;
+  background: #f7f8fc;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #e9edff;
+  color: #294bb4;
+}
+
+.lesson {
+  background: #f7f8fd;
+  border-radius: 14px;
+  padding: 20px;
+  line-height: 1.7;
+}
+
+.example {
+  background: #edf7ff;
+  border-left: 4px solid #5288db;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+/* QUIZ */
+
+.quiz-question {
+  font-size: 19px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.answers {
+  display: grid;
+  gap: 10px;
+}
+
+.answer {
+  border: 1px solid #e6eaf3;
+  background: white;
+  padding: 13px;
+  border-radius: 10px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.answer:hover { background: #f0f3ff; }
+
+.answer.correct { background: #e3f8ed; }
+
+.answer.wrong { background: #fff0ef; }
+
+.feedback {
+  font-weight: bold;
+  margin-top: 15px;
+  min-height: 24px;
+}
+
+.small-btn {
+  border: none;
+  background: #344fbb;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+/* WORD GAME */
+
+.word {
+  font-size: 30px;
+  font-weight: bold;
+  color: #3d58b6;
+  letter-spacing: 4px;
+}
+
+.input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cfd6e5;
+  border-radius: 10px;
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--navy);
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+  .cards { grid-template-columns: 1fr 1fr; }
+  .details-grid { grid-template-columns: 1fr 1fr; }
+  .hero h1 { font-size: 45px; }
+  .navlinks { gap: 10px; }
+}
+
+@media(max-width: 540px) {
+  .cards, .details-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 36px; }
+  .nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+<nav class="nav">
+
+<div class="brand">
+
+<div class="logo">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTpb0-F6ET6D-rkMlJoDkzUl62QCjhZuGqndfM3zurP--iRaMusVezouU&s=10"
+alt="Usman Public School Logo">
+</div>
+
+<div>USMAN PUBLIC SCHOOL SYSTEM</div>
+
+</div>
+
+<div class="navlinks">
+<a href="#home">Home</a>
+<a href="#learn">Learn</a>
+<a href="#vocabulary">Vocabulary</a>
+<a href="#challenge">Challenges</a>
+</div>
+
+</nav>
+</header>
+
+<!-- HOMEPAGE -->
+
+<section class="hero" id="home">
+
+<div class="hero-inner">
+
+<div class="school-name">USMAN PUBLIC SCHOOL SYSTEM</div>
+
+<h1>
+ENGLISH <span>WORLD</span>
+</h1>
+
+<p><strong>Learn • Explore • Practice</strong></p>
+
+<p>
+Explore grammar, discover powerful words
+and test your knowledge through fun activities.
+Learning English starts here!
+</p>
+
+<a class="btn" href="#learn">Start Exploring →</a>
+
+</div>
+</section>
+
+<main>
+
+<!-- DESIGNER INFORMATION -->
+
+<section class="details-panel">
+
+<h2>Website Designer Information</h2>
+
+<div class="details-grid">
+
+<div class="detail">
+<strong>DESIGNER NAME</strong>
+<span>[MUHAMMAD AHAD SHABBIR]</span>
+</div>
+
+<div class="detail">
+<strong>CLASS</strong>
+<span>[8]</span>
+</div>
+
+<div class="detail">
+<strong>SECTION</strong>
+<span>[BLUE]</span>
+</div>
+
+<div class="detail">
+<strong>ROLL NUMBER</strong>
+<span>[6]</span>
+</div>
+
+<div class="detail">
+<strong>GR NUMBER</strong>
+<span>[C2-4267]</span>
+</div>
+
+</div>
+</section>
+
+<!-- LEARNING ZONES -->
+
+<section id="learn">
+
+<div class="section-head">
+<h2>Explore Learning Zones</h2>
+<p>Choose a topic and begin your learning journey.</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">📘</div>
+<h3>Grammar Academy</h3>
+<p>Understand sentence structures, tenses and parts of speech.</p>
+<a href="#grammar">Explore Grammar →</a>
+</div>
+
+<div class="card" id="vocabulary">
+<div class="icon">🔤</div>
+<h3>Vocabulary Zone</h3>
+<p>Grow your vocabulary with useful words, meanings and sentences.</p>
+<a href="#wordgame">Build Vocabulary →</a>
+</div>
+
+<div class="card">
+<div class="icon">🏆</div>
+<h3>Quiz Challenge</h3>
+<p>Check your knowledge and get instant feedback.</p>
+<a href="#challenge">Take Quiz →</a>
+</div>
+
+</div>
+</section>
+
+<!-- GRAMMAR ACADEMY -->
+
+<section class="panel" id="grammar">
+
+<h2>📘 Grammar Academy</h2>
+<p>Select a lesson to learn its rules.</p>
+
+<div class="tabs">
+<button class="tab active" data-topic="tenses">Tenses</button>
+<button class="tab" data-topic="voice">Active & Passive</button>
+<button class="tab" data-topic="parts">Parts of Speech</button>
+<button class="tab" data-topic="sentences">Sentence Types</button>
+</div>
+
+<div class="lesson" id="lessonContent">
+<h3>Present Simple Tense</h3>
+<p><strong>Use:</strong> For habits, routines and general truths.</p>
+<p><strong>Structure:</strong> Subject + base verb (add s/es with he, she, it).</p>
+<div class="example">
+<strong>Example:</strong> She reads a book every day.
+</div>
+</div>
+</section>
+
+<!-- QUIZ -->
+
+<section class="panel" id="challenge">
+
+<h2>🏆 Grammar Challenge</h2>
+<p>Choose the correct answer. Your score updates instantly.</p>
+
+<div class="quiz-question" id="question">
+1. Choose the correct sentence.
+</div>
+
+<div class="answers" id="answers"></div>
+<div class="feedback" id="feedback"></div>
+
+<button class="small-btn" id="nextBtn">Next Question →</button>
+<p id="score">Score: 0 / 0</p>
+
+</section>
+
+<!-- WORD GAME -->
+
+<section class="panel" id="wordgame">
+
+<h2>🔤 Word Scramble</h2>
+<p>Put the letters in the correct order to make an English word.</p>
+
+<div class="word" id="scramble">R A E L N</div>
+
+<input class="input" id="wordInput" placeholder="Type your answer">
+
+<button class="small-btn" id="checkWord">Check Word</button>
+
+<div class="feedback" id="wordFeedback"></div>
+
+</section>
+
+<!-- WORD OF THE DAY -->
+
+<section class="panel">
+
+<h2>💡 Word of the Day</h2>
+
+<div class="word">Resilient</div>
+
+<p>
+<strong>Meaning:</strong>
+Able to recover and keep going after difficulties.
+</p>
+
+<div class="example">
+<strong>Example:</strong>
+A resilient student learns from mistakes and keeps trying.
+</div>
+
+</section>
+
+</main>
+
+<footer>
+<h3>USMAN PUBLIC SCHOOL</h3>
+<p>ENGLISH WORLD</p>
+<p>Learn • Explore • Practice</p>
+<p>Created for our school English exhibition.</p>
+</footer>
+
+<script>
+
+// GRAMMAR LESSONS
+
+const lessons = {
+tenses: {
+title: "Present Simple Tense",
+use: "For habits, routines and general truths.",
+structure: "Subject + base verb (add s/es with he, she, it).",
+example: "She reads a book every day."
+},
+voice: {
+title: "Active and Passive Voice",
+use: "Active focuses on the doer. Passive focuses on the action receiver.",
+structure: "Active: Subject + verb + object. Passive: Object + be verb + past participle.",
+example: "The work is checked by the teacher."
+},
+parts: {
+title: "Parts of Speech",
+use: "Words are grouped according to their jobs in a sentence.",
+structure: "Noun, pronoun, verb, adjective, adverb, preposition, conjunction and interjection.",
+example: "The clever student answered quickly."
+},
+sentences: {
+title: "Types of Sentences",
+use: "Sentences can be classified by purpose or structure.",
+structure: "Simple, compound and complex sentences; statements, questions, commands and exclamations.",
+example: "Although it rained, we played inside."
+}
+};
+
+// CHANGE GRAMMAR LESSON
+
+document.querySelectorAll(".tab").forEach(button => {
+button.addEventListener("click", () => {
+
+document.querySelectorAll(".tab")
+.forEach(b => b.classList.remove("active"));
+
+button.classList.add("active");
+
+const lesson = lessons[button.dataset.topic];
+
+document.getElementById("lessonContent").innerHTML = `
+<h3>${lesson.title}</h3>
+<p><strong>Use:</strong> ${lesson.use}</p>
+<p><strong>Structure:</strong> ${lesson.structure}</p>
+<div class="example">
+<strong>Example:</strong> ${lesson.example}
+</div>
+`;
+});
+});
+
+// QUIZ QUESTIONS
+
+const questions = [
+{
+q: "1. Choose the correct sentence.",
+a: ["She go to school every day.", "She goes to school every day.", "She going to school every day."],
+c: 1,
+e: "With she, he or it, we usually add s or es."
+},
+{
+q: "2. What is the past participle of write?",
+a: ["Wrote", "Writing", "Written"],
+c: 2,
+e: "Write, wrote, written."
+},
+{
+q: "3. Which word is an adjective?",
+a: ["Beautiful", "Quickly", "Run"],
+c: 0,
+e: "An adjective describes a noun."
+},
+{
+q: "4. Choose the passive voice.",
+a: ["The cat chased the mouse.", "The mouse was chased by the cat.", "The cat is chasing the mouse."],
+c: 1,
+e: "The receiver of the action becomes the subject."
+},
+{
+q: "5. Which is a conjunction?",
+a: ["Under", "Because", "Happy"],
+c: 1,
+e: "A conjunction joins words or clauses."
+}
+];
+
+let qi = 0;
+let score = 0;
+let answered = false;
+
+function renderQ() {
+
+answered = false;
+
+const q = questions[qi];
+
+document.getElementById("question").textContent = q.q;
+document.getElementById("feedback").textContent = "";
+
+document.getElementById("answers").innerHTML =
+q.a.map((answer, i) => `
+<button class="answer" data-i="${i}">
+${String.fromCharCode(65+i)}. ${answer}
+</button>
+`).join("");
+
+document.querySelectorAll(".answer").forEach(button => {
+
+button.addEventListener("click", () => {
+
+if (answered) return;
+
+answered = true;
+
+const chosen = Number(button.dataset.i);
+
+document.querySelectorAll(".answer").forEach((b, i) => {
+if (i === q.c) b.classList.add("correct");
+});
+
+if (chosen === q.c) {
+score++;
+document.getElementById("feedback").textContent =
+"Correct! " + q.e;
+} else {
+button.classList.add("wrong");
+document.getElementById("feedback").textContent =
+"Not quite. " + q.e;
+}
+
+document.getElementById("score").textContent =
+`Score: ${score} / ${qi + 1}`;
+
+});
+});
+}
+
+renderQ();
+
+// NEXT QUESTION
+
+document.getElementById("nextBtn")
+.addEventListener("click", () => {
+
+if (!answered) {
+document.getElementById("feedback").textContent =
+"Choose an answer first.";
+return;
+}
+
+qi++;
+
+if (qi >= questions.length) {
+
+document.getElementById("question").textContent =
+`Challenge complete! You scored ${score} out of ${questions.length}.`;
+
+document.getElementById("answers").innerHTML =
+'<button class="answer" id="restart">Try Again ↻</button>';
+
+document.getElementById("restart").onclick = () => {
+qi = 0;
+score = 0;
+document.getElementById("score").textContent = "Score: 0 / 0";
+document.getElementById("nextBtn").style.display = "inline-block";
+renderQ();
+};
+
+document.getElementById("nextBtn").style.display = "none";
+
+} else {
+renderQ();
+}
+});
+
+// WORD SCRAMBLE GAME
+
+const words = [
+{s: "R A E L N", a: "learn"},
+{s: "C H O O S L", a: "school"},
+{s: "D R E F I N", a: "friend"},
+{s: "G A U G E N L", a: "language"}
+];
+
+let wi = 0;
+
+function showWord() {
+document.getElementById("scramble").textContent = words[wi].s;
+document.getElementById("wordInput").value = "";
+document.getElementById("wordFeedback").textContent = "";
+}
+
+document.getElementById("checkWord")
+.addEventListener("click", () => {
+
+const answer = document.getElementById("wordInput")
+.value.trim().toLowerCase();
+
+if (answer === words[wi].a) {
+
+document.getElementById("wordFeedback").textContent =
+"Excellent! That's correct.";
+
+wi = (wi + 1) % words.length;
+
+setTimeout(showWord, 1100);
+
+} else {
+
+document.getElementById("wordFeedback").textContent =
+"Try again. Look carefully at the letters!";
+
+}
+});
+
+</script>
+
+</body>
+</html>
